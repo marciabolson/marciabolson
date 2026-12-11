@@ -1,9 +1,11 @@
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,100:D89AB5&height=220&section=header&text=Marcia%20Bolson&fontSize=45&fontColor=49283A&fontAlignY=35&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20Data%20Engineering&descAlignY=55&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,100:D89AB5&height=220&section=header&text=𝑀𝑎𝑟𝑐𝑖𝑎%20𝐵𝑜𝑙𝑠𝑜𝑛&fontSize=45&fontColor=49283A&fontAlignY=35&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20Data%20Engineering&descAlignY=58&descSize=17"/>
 
 </div>
+
 
 ## Sobre mim
 
